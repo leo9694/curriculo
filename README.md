@@ -2,7 +2,7 @@
 
 Experimento de organização de um currículo em HTML, com navegação por seções e uma linha do tempo profissional.
 
-**Os cargos e textos de exemplo do tema são ilustrativos.** Meu histórico profissional atualizado está no [LinkedIn](https://www.linkedin.com/in/leonardo-gabriel-42a861210/).
+**Os cargos e textos de exemplo do tema são ilustrativos.** Meu histórico profissional atualizado está no [LinkedIn](https://www.linkedin.com/in/leonardo-gabriel9/).
 
 ## Visualização
 
